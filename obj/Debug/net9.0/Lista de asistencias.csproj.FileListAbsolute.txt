@@ -1,0 +1,14 @@
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\bin\Debug\net9.0\Lista de asistencias.exe
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\bin\Debug\net9.0\Lista de asistencias.deps.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\bin\Debug\net9.0\Lista de asistencias.runtimeconfig.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\bin\Debug\net9.0\Lista de asistencias.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\bin\Debug\net9.0\Lista de asistencias.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\obj\Debug\net9.0\Lista de asistencias.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\obj\Debug\net9.0\Lista de asistencias.AssemblyInfoInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\obj\Debug\net9.0\Lista de asistencias.AssemblyInfo.cs
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\obj\Debug\net9.0\Lista de asistencias.csproj.CoreCompileInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\obj\Debug\net9.0\Lista de asistencias.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\obj\Debug\net9.0\refint\Lista de asistencias.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\obj\Debug\net9.0\Lista de asistencias.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\obj\Debug\net9.0\Lista de asistencias.genruntimeconfig.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT I\Lista de asistencias\obj\Debug\net9.0\ref\Lista de asistencias.dll
